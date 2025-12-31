@@ -33,18 +33,20 @@ This project uses the dataset `Heart_Disease_Prediction.csv` to:
   - `Thallium`
 
 ## 3) Project and file structure
-heart_project/
-    data/
-        Heart_Disease_Prediction.csv
-    outputs/                 (created automatically when you run the code)
-    src/
-        io_utils.py            (loading CSV and output folder helpers)
-        eda.py                 (basic stats and plots)
-        train.py               (train/evaluate models and save best model)
-        predict_user.py        (user enters his or her data -> prediction)
-    main.py                  (main entry point)
-    requirements.txt         (packages to install)
-    README.md                (this file)
+```text
+heart-disease-prediction/
+  data/
+    Heart_Disease_Prediction.csv
+  outputs/                 (created automatically when you run the code)
+  src/
+    io_utils.py            (loading CSV and output folder helpers)
+    eda.py                 (basic stats and plots)
+    train.py               (train/evaluate models and save best model)
+    predict_user.py        (user enters his or her data -> prediction)
+  main.py                  (main entry point)
+  requirements.txt         (packages to install)
+  README.md                (this file)
+```
 
 ## 4) Requirements
 - Python 3.9+ recommended
